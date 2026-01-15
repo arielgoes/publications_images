@@ -1,2 +1,2 @@
-# publications_images
-A set of folder with publication images (submitted/axccepted/rejected/planned)
+# Images Repository
+A set of folder with resource images (e.g., from publications, presentations, etc.)
